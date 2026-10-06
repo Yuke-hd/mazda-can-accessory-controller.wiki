@@ -1,4 +1,4 @@
-# Implementation Plan: Extensible BLE live signals
+# Implementation Plan: 
 
 Status: issue breakdown requested by the owner on 2026-10-06. This plan
 records scoped future work; no production implementation has started.
